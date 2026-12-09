@@ -1,6 +1,6 @@
 ![Banner](assets/Banner3.png)
 
-# **🏦** RAG-Based Bank Recommendation System (v2.5)
+#  RAG-Based Bank Recommendation System (v2.5)
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)![FastAPI](https://img.shields.io/badge/FastAPI-Framework-009688?logo=fastapi)![OpenAI](https://img.shields.io/badge/OpenAI-GPT--API-black?logo=openai)![FAISS](https://img.shields.io/badge/FAISS-Vector%20DB-orange)![License](https://img.shields.io/badge/License-MIT-green)
 
@@ -9,7 +9,7 @@ It combines semantic search with large language models to generate **data-ground
 
 ---
 
-## 🚀 Why This Project?
+##  Why This Project?
 
 Traditional rule-based systems struggle with personalization.
 This project demonstrates how to:
@@ -20,22 +20,22 @@ This project demonstrates how to:
 
 ---
 
-## 🎥 Demo
+##  Demo
 
 <img src="assets/demo.gif" alt="Demo" width="500">
 
 
-## **👉** [Watch full demo video](assets/demo.gif)
+##  [Watch full demo video](assets/demo.gif)
 
-## ✨ Features
+##  Features
 
-- 🔍 Semantic customer matching via embeddings
-- 🧠 RAG-based recommendation engine
-- ⚙️ LLM + tool-calling architecture
-- 📊 Data-grounded outputs (not hallucinated)
-- 🔒 Modular and production-ready design
+-  Semantic customer matching via embeddings
+-  RAG-based recommendation engine
+-  LLM + tool-calling architecture
+-  Data-grounded outputs (not hallucinated)
+-  Modular and production-ready design
 
-## **🏗️** Architecture
+##  Architecture
 
 ![alt text](assets/Project_Architecture2.png)
 
@@ -49,7 +49,7 @@ This project demonstrates how to:
 
 ---
 
-## ⚙️ Quick Start
+##  Quick Start
 
 ```bash
 
@@ -73,11 +73,11 @@ Add it to your shell config:
 
 ---
 
-## ▶️ Run the API
+##  Run the API
 
 PYTHONPATH=src uvicorn scripts.api:app --reload
 
-## 🧪Example Usage
+## Example Usage
 
 **Request**
 
@@ -95,7 +95,7 @@ curl -X POST "http://127.0.0.1:8000/recommend" \
 
 }
 
-## 🧠 How It Works
+##  How It Works
 
 **Embedding Layer**
 
@@ -110,7 +110,7 @@ Injects retrieved data into LLM prompts
 
 Produces grounded, explainable recommendations
 
-## 📁 Project Structure
+##  Project Structure
 
 bank-recommendation-rag/
 
@@ -128,7 +128,7 @@ bank-recommendation-rag/
 
 │── config/ Settings
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 - **Python**
 - **FastAPI**
@@ -153,7 +153,7 @@ This project includes a **GitHub Actions pipeline** that:
 - Cloud deployment (AWS / GCP / Render)
 - Monitoring & logging
 
-## 🧾 Closing Notes
+##  Closing Notes
 
 This project showcases a **real-world RAG application** in the banking domain, demonstrating how to:
 
@@ -163,10 +163,10 @@ This project showcases a **real-world RAG application** in the banking domain, d
 
 Currently, the rules specify 2–3 distinct recommendations. The number of recommendations can be configured in the RAG pipeline under the llm
 
-## 👤 Author
+##  Author
 
 **Negash B.**
 
-## 📄 License
+##  License
 
 This project is licensed under [MIT License](LICENSE.md)
